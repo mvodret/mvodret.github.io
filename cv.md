@@ -1,18 +1,8 @@
 ---
 layout: default
-
+title: Cv
+permalink: /cv.html
 ---
-
-{% include styles.html %}
-
-<nav class="nav-clean">
-  <a href="/">Home</a>
-  <a href="/cv" class="current">CV</a>
-  <a href="/publications">Publications</a>
-  <a href="/talks">Talks</a>
-  <a href="/teaching">Teaching</a>
-  <a href="/contact">Contact</a>
-</nav>
 
 ## Education
 

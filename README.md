@@ -45,7 +45,7 @@ docker compose down
 
 ## 📝 Making Changes
 
-1. Edit any `.md` file in the root directory
+1. Edit `index.md` for homepage sections, or any `.md` file for the detailed pages.
 2. The website will automatically reload thanks to LiveReload
 3. Once satisfied with changes, follow the deployment steps below
 
@@ -97,7 +97,7 @@ git push origin main
 
 ## 🎨 Theme & Styling
 
-- **Theme**: [Tactile](https://github.com/pages-themes/tactile) by GitHub Pages
+- **Theme**: Custom Jekyll layout in `_layouts/default.html` and `assets/css/site.css`
 - **Custom Navigation**: Clean, responsive navigation menu with hover effects
 - **Live Reload**: Automatic browser refresh during development
 
@@ -106,7 +106,7 @@ git push origin main
 - **Generator**: Jekyll 3.9.5
 - **Ruby**: 3.3.5 (via rbenv)
 - **Hosting**: GitHub Pages
-- **Theme**: Remote theme `pages-themes/tactile@v0.2.0`
+- **Theme**: Custom local layout
 - **Development**: Native Jekyll with Live Reload
 
 ### Prerequisites

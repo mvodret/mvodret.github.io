@@ -1,18 +1,8 @@
 ---
 layout: default
+title: Teaching
+permalink: /teaching.html
 ---
-
-{% include styles.html %}
-
-<nav class="nav-clean">
-
-  <a href="/">Home</a>
-  <a href="/cv">CV</a>
-  <a href="/publications">Publications</a>
-  <a href="/talks">Talks</a>
-  <a href="/teaching" class="current">Teaching</a>
-  <a href="/contact">Contact</a>
-</nav>
 
 ### University of Milan (2025)
 **Esercitazioni di Meccanica Statistica**  

@@ -1,22 +1,11 @@
 ---
 layout: default
-
+title: Contact
+permalink: /contact.html
 ---
 
-{% include styles.html %}
-
-<nav class="nav-clean">
-
-  <a href="/">Home</a>
-  <a href="/cv">CV</a>
-  <a href="/publications">Publications</a>
-  <a href="/talks">Talks</a>
-  <a href="/teaching">Teaching</a>
-  <a href="/contact" class="current">Contact</a>
-</nav>
-
-<div style="display: flex; align-items: flex-start; gap: 40px; margin-bottom: 30px;">
-  <div style="flex: 1;">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px; margin-bottom: 30px;">
+  <div style="flex: 1 1 220px;">
     <h2>Get in Touch</h2>
     <p>I'm always interested in discussing research collaborations, speaking opportunities, or questions about my work in complex systems, agent-based modeling, and quantitative finance.</p>
     
@@ -35,7 +24,7 @@ layout: default
     </ul>
   </div>
   
-  <div style="flex: 1;">
+  <div style="flex: 1 1 220px;">
     <h2>Find Me Online</h2>
     <div style="margin: 20px 0;">
       <p><strong>🎓 Academic Profiles</strong></p>

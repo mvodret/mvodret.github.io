@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="profile">
+      <a class="identity" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/images/profile.png' | relative_url }}" alt="Michele Vodret" width="160" height="160">
+        <h1>Michele Vodret</h1>
+      </a>
+      <p class="role">Postdoctoral researcher<br><span>University of Milan</span></p>
+      <div class="profile-links">
+        <a href="mailto:michele.vodret@unimi.it">Email</a>
+        <a href="https://scholar.google.com/citations?user=BjqSd7cAAAAJ">Scholar</a>
+        <a href="https://github.com/mvodret">GitHub</a>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#about">About</a>
+        <a href="{{ '/' | relative_url }}#research">Research</a>
+        <a href="{{ '/' | relative_url }}#publications">Publications</a>
+        <a href="{{ '/' | relative_url }}#experience">CV &amp; experience</a>
+        <a href="{{ '/' | relative_url }}#teaching">Teaching</a>
+        <a href="{{ '/' | relative_url }}#talks">Talks</a>
+        <a href="{{ '/' | relative_url }}#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false">Dark appearance</button>
+    </aside>
+    <main id="main">
+      {{ content }}
+      <footer>© Michele Vodret</footer>
+    </main>
+  </div>
+</body>
+</html>

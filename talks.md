@@ -1,18 +1,8 @@
 ---
 layout: default
+title: Talks
+permalink: /talks.html
 ---
-
-{% include styles.html %}
-
-<nav class="nav-clean">
-
-  <a href="/">Home</a>
-  <a href="/cv">CV</a>
-  <a href="/publications">Publications</a>
-  <a href="/talks" class="current">Talks</a>
-  <a href="/teaching">Teaching</a>
-  <a href="/contact">Contact</a>
-</nav>
 
 ### 2021
 
@@ -59,4 +49,4 @@ Regular presentations at:
 
 ---
 
-*If you'd like to invite me to speak at your event, please [contact me](contact.html).*
+*If you'd like to invite me to speak at your event, please [contact me](/contact.html).*

@@ -1,18 +1,8 @@
 ---
 layout: default
-
+title: Publications
+permalink: /publications.html
 ---
-
-{% include styles.html %}
-
-<nav class="nav-clean">
-  <a href="/">Home</a>
-  <a href="/cv">CV</a>
-  <a href="/publications" class="current">Publications</a>
-  <a href="/talks">Talks</a>
-  <a href="/teaching">Teaching</a>
-  <a href="/contact">Contact</a>
-</nav>
 
 ## Published Research Papers
 
