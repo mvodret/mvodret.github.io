@@ -58,6 +58,14 @@ permalink: /
     <li>Mathematical Approaches in Complex Systems Workshop, Trieste (2021)</li>
   </ul>
 </section>
+<section id="personal-projects">
+  <h2>Personal projects</h2>
+  <div class="entry">
+    <h3>Quiz Nautica</h3>
+    <p>Outside research, I am a skipper. I developed this interactive quiz to help aspiring skippers prepare for the Italian boating licence exam.</p>
+    <p><a href="https://mvodret.github.io/quiz-nautica/">Take the nautical quiz (in Italian)</a></p>
+  </div>
+</section>
 <section id="contact">
   <h2>Contact</h2>
   <p>University of Milan · Milan, Italy</p>
