@@ -4,9 +4,9 @@ permalink: /
 ---
 <section id="about">
   <h2>About</h2>
-  <p class="lead">I am a researcher at the intersection of statistical physics, machine learning and complex systems, currently based at the University of Milan.</p>
-  <p>My work combines theoretical modeling and data-driven methods to understand collective behavior and complex dynamics. I am interested in how statistical and information-theoretic approaches can reveal structure in biological, social and financial systems.</p>
-  <p>My current research includes neural time series, medical data analysis and network-based approaches to healthcare. Previously, I was a postdoctoral researcher at CentraleSupélec and completed my PhD in physics at École Polytechnique in collaboration with Capital Fund Management.</p>
+  
+  <p>I am interested in understanding how collective behavior emerges in complex systems and how meaningful information can be extracted from their dynamics. My research lies at the intersection of statistical physics, information theory and machine learning.</p><div><br></div><div>I develop theoretical and data-driven methods to identify structure, characterize dynamics and uncover interpretable patterns in complex data. My work spans applications in neuroscience, healthcare, human behavior and financial markets, with a current focus on neural dynamics and cancer risk stratification.</div><div><br></div><div>I am currently a postdoctoral researcher at the University of Milan, working with Caterina A. M. La Porta and Stefano Zapperi. Previously, I worked with Damien Challet at CentraleSupélec. I obtained my PhD in Physics from École Polytechnique in collaboration with Capital Fund Management, under the supervision of Michael Benzaquen, Iacopo Mastromatteo and Bence Tóth.</div><p></p>
+  
   <p class="subtitle">Milan, Italy · <a href="mailto:michele.vodret@unimi.it">michele.vodret@unimi.it</a></p>
 </section><section id="research">
   <h2>Research</h2>
